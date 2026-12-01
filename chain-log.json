@@ -1,25 +1,5 @@
 [
  {
-  "at": "2026-12-01T02:24:15.921Z",
-  "started_at": "2026-12-01T02:23:43Z",
-  "duration_ms": 32921,
-  "commit": "c8ec747",
-  "run": "46560700499",
-  "data": {
-   "attempts": 1,
-   "ok": true
-  },
-  "artifact": {
-   "attempts": 1,
-   "ok": true
-  },
-  "deploy": {
-   "attempts": 1,
-   "ok": true
-  },
-  "url": "https://legolasoriginall.github.io/news-radar/"
- },
- {
   "at": "2026-12-01T02:38:11.924Z",
   "started_at": "2026-12-01T02:37:38Z",
   "duration_ms": 33924,
@@ -1195,6 +1175,26 @@
   },
   "deploy": {
    "attempts": 2,
+   "ok": true
+  },
+  "url": "https://legolasoriginall.github.io/news-radar/"
+ },
+ {
+  "at": "2026-12-01T16:18:45.455Z",
+  "started_at": "2026-12-01T16:18:10Z",
+  "duration_ms": 35455,
+  "commit": "87b8d52",
+  "run": "46689461633",
+  "data": {
+   "attempts": 1,
+   "ok": true
+  },
+  "artifact": {
+   "attempts": 1,
+   "ok": true
+  },
+  "deploy": {
+   "attempts": 1,
    "ok": true
   },
   "url": "https://legolasoriginall.github.io/news-radar/"
